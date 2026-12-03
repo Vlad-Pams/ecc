@@ -44,7 +44,7 @@ function seedRepo(rootDir, overrides = {}) {
     }, null, 2),
     'docs/ECC-2.0-GA-ROADMAP.md': [
       'ECC Platform Roadmap',
-      'https://linear.app/itomarkets/project/ecc-platform-roadmap-52b328ee03e1',
+      'Linear project: ecc-platform-roadmap (upstream)',
       'ITO-44',
       'ITO-59'
     ].join('\n'),

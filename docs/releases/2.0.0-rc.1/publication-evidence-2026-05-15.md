@@ -39,7 +39,7 @@ up.
 
 The detailed execution roadmap now lives in Linear project:
 
-<https://linear.app/itomarkets/project/ecc-platform-roadmap-52b328ee03e1>
+`ecc-platform-roadmap` (upstream Linear project)
 
 The project contains 16 issue-level lanes and 5 milestones:
 

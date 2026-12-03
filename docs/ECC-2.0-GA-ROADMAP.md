@@ -2,9 +2,9 @@
 
 This roadmap is the durable repo mirror for the active Linear project:
 
-<https://linear.app/itomarkets/project/ecc-platform-roadmap-52b328ee03e1>
+`ecc-platform-roadmap` (upstream Linear project)
 
-Linear issue creation is available again in the Ito Markets workspace. The live
+Linear issue creation is available again in the upstream Linear workspace. The live
 execution truth is split across:
 
 - the Linear project documents, issue lanes, dependencies, and milestones;

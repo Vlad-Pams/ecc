@@ -1,6 +1,6 @@
 # ECC 2.1.0: Plan Canvas, Kimi Harness, and Self-Hosted Compute
 
-ECC 2.1 turns plan review into a visual loop and opens the harness to self-hosted models. Plan Canvas lets you review agent plans in the browser. Point at the part you mean instead of retyping it in chat. A new Kimi Code install target and a verified Itô GPU path make ECC + open-source models a first-class setup, backed by our public sponsors: Moonshot AI (Kimi), Itô, and Atlas Cloud.
+ECC 2.1 turns plan review into a visual loop and opens the harness to self-hosted models. Plan Canvas lets you review agent plans in the browser. Point at the part you mean instead of retyping it in chat. A new Kimi Code install target makes ECC + open-source models a first-class setup, backed by our public sponsors: Moonshot AI (Kimi) and Atlas Cloud.
 
 ## Plan Canvas: review plans by pointing, not retyping
 
@@ -26,19 +26,13 @@ npx ecc-universal doctor --target kimi
 kimi
 ```
 
-## Self-host on Itô GPUs
+## Self-host on any GPUs
 
-Run ECC against any self-hosted open-source model. If you need GPU capacity, [Itô](https://compute.itomarkets.com) is ECC's preferred compute sponsor. The integration shipped guarded end to end:
-
-- `ecc ito find`: opt-in bridge to the canonical Itô CLI that submits a live, authenticated RFQ (it does not reserve capacity)
-- Guarded live node qualification and read-only compute handoff
-- Credential-bearing CLI shims are rejected outright
-
-The sponsorship link itself is passive: it does not invoke an RFQ, reserve capacity, provision compute, or configure serving. Managed inference through Itô is not live yet. Any GPU provider works, and ECC stays provider-agnostic.
+Run ECC against any self-hosted open-source model. Any GPU provider works, and ECC stays provider-agnostic.
 
 ## Partners
 
-[Moonshot AI (Kimi)](https://www.moonshot.ai), [Itô](https://compute.itomarkets.com), and [Atlas Cloud](https://www.atlascloud.ai) are now public sponsors of ECC. The README documents a recommended self-host path: Itô for GPU capacity, a Kimi checkpoint served behind a compatible endpoint, then Kimi Code + ECC on top. Each choice remains separate and swappable.
+[Moonshot AI (Kimi)](https://www.moonshot.ai) and [Atlas Cloud](https://www.atlascloud.ai) are now public sponsors of ECC. The README documents a recommended self-host path: any GPU provider for capacity, a Kimi checkpoint served behind a compatible endpoint, then Kimi Code + ECC on top. Each choice remains separate and swappable.
 
 ## Also in 2.1
 

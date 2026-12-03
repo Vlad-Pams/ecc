@@ -82,11 +82,6 @@ Product integrations should behave like repeatable distribution loops:
 4. convert sanitized product usage back into ECC skills, docs, or evidence;
 5. route serious teams toward sponsors, Pro, partners, or consulting.
 
-Itô is the current example: prediction-market research, basket comparison,
-manual non-advisory planning, and data-atlas workflows can be distributed
-through ECC, while live Itô data and account-specific calls remain gated by
-`ITO_API_KEY` and separate from ECC Tools billing.
-
 ## Release Gates
 
 | Lane | Done when | Current action |

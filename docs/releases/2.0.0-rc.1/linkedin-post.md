@@ -23,9 +23,6 @@ I did not publish private workspace state. I shipped the reusable layer:
 - Hermes import guidance for turning local operator patterns into public ECC skills
 - release-readiness gates for PRs, issues, discussions, Linear progress, legacy tails, observability, and supply-chain checks
 - a deterministic preview-pack smoke test so the public pack can be verified before a release action
-- a gated Itô prediction-market skill pack for research, comparison, planning,
-  and risk review, with Itô API access kept separate from ECC Tools and
-  approval-based
 
 The leverage is not just better prompting.
 

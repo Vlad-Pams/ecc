@@ -26,7 +26,7 @@
       "wraps third-party SaaS (exa, context7, fal, videodb, x-api, social/marketing/SEO/outreach)",
       "integrates commercial products (ECC Tools, ecc.tools, AgentShield, billing/ops skills)",
       "depends on Claude-Code-only mechanics (hooks, agent rosters/orch-*, continuous-learning, loops, hookify, cost tracking, session save/resume, gateguard)",
-      "venture-specific (ito-*, prediction-market-*, hermes-*, nasiko-*, openclaw-*, x402)",
+      "venture-specific (prediction-market-*, hermes-*, nasiko-*, openclaw-*, x402)",
       "niche domain pack (healthcare/HIPAA, supply chain/logistics, homelab, scientific, visa/legal docs) or offensive security (bug bounty)"
     ]
   },
@@ -258,10 +258,6 @@
       "investor-outreach": "fundraising outreach",
       "ios-icon-gen": "Iconify API network calls at runtime",
       "iterative-retrieval": "multi-agent subagent context mechanics; links to external social post",
-      "ito-baskets": "venture-specific ito-*",
-      "ito-compute": "venture-specific ito-*",
-      "ito-inference": "venture-specific ito-*",
-      "ito-training": "venture-specific ito-*",
       "jira-integration": "wraps Jira SaaS API",
       "knowledge-ops": "ops skill over MCP memory and vector stores",
       "laravel-plugin-discovery": "wraps LaraPlugins.io SaaS MCP",

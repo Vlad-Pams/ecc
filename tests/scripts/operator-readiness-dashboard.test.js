@@ -60,7 +60,7 @@ function seedRepo(rootDir, overrides = {}) {
       'video-release-artifacts-present'
     ].join('\n'),
     'docs/ECC-2.0-GA-ROADMAP.md': [
-      'https://linear.app/itomarkets/project/ecc-platform-roadmap-52b328ee03e1',
+      'Linear project: ecc-platform-roadmap (upstream)',
       'Linear ITO-44 ITO-59',
       'AgentShield PR #92 #78-#92 checksum-backed policy export policy promote checksum-verified policy promotion',
       'AgentShield Enterprise Iteration',
@@ -506,7 +506,7 @@ function runTests() {
     try {
       seedRepo(rootDir, {
         'docs/ECC-2.0-GA-ROADMAP.md': [
-          'https://linear.app/itomarkets/project/ecc-platform-roadmap-52b328ee03e1',
+          'Linear project: ecc-platform-roadmap (upstream)',
           'Linear ITO-44 ITO-59',
           'AgentShield Enterprise Iteration',
           'ECC-Tools PR #78',
@@ -642,7 +642,7 @@ function runTests() {
       try {
         seedRepo(rootDir, {
           'docs/ECC-2.0-GA-ROADMAP.md': [
-            'https://linear.app/itomarkets/project/ecc-platform-roadmap-52b328ee03e1',
+            'Linear project: ecc-platform-roadmap (upstream)',
             'Linear ITO-44 ITO-59',
             'AgentShield Enterprise Iteration',
             marker,
@@ -669,7 +669,7 @@ function runTests() {
     try {
       seedRepo(rootDir, {
         'docs/ECC-2.0-GA-ROADMAP.md': [
-          'https://linear.app/itomarkets/project/ecc-platform-roadmap-52b328ee03e1',
+          'Linear project: ecc-platform-roadmap (upstream)',
           'Linear ITO-44 ITO-59',
           'AgentShield PR #92 #78-#92 checksum-backed policy export policy promote checksum-verified policy promotion',
           'AgentShield Enterprise Iteration',

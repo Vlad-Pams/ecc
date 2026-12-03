@@ -54,19 +54,14 @@ The Mini Shai-Hulud/TanStack campaign forced a real supply-chain loop:
 - preview-pack smoke gate
 - X, LinkedIn, and article drafts
 
-8/ It also adds the public teaser surface for the Itô prediction-market skill
-pack.
-
-That is separate from ECC Tools billing and Itô remains a separate business.
-
-The public skills are research, comparison, planning, and risk review.
+8/ It also adds public prediction-market skills for research, comparison,
+planning, and risk review.
 
 9/ Important boundary:
 
 No investment advice.
 No default live trading.
 No private keys.
-No Itô-backed call without explicit gated API access.
 
 Useful workflow shape first, gated data access second.
 
@@ -107,9 +102,6 @@ Hermes x ECC setup:
 
 15/ Release notes:
 <https://github.com/affaan-m/ECC/blob/main/docs/releases/2.0.0-rc.1/release-notes.md>
-
-Itô skill pack boundary:
-<https://github.com/affaan-m/ECC/blob/main/docs/releases/2.0.0-rc.1/ito-prediction-market-skill-pack.md>
 
 URL ledger:
 <https://github.com/affaan-m/ECC/blob/main/docs/releases/2.0.0-rc.1/release-url-ledger-2026-05-19.md>

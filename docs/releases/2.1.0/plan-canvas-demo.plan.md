@@ -64,7 +64,6 @@ sequenceDiagram
 
 - [x] Plan Canvas: annotate, chat, approve from the browser
 - [x] Kimi Code install target with Moonshot AI
-- [x] Verified self-host path on Itô GPUs
 - [ ] Ship ECC 2.1 release + announcement
 - [x] Demo video (you are watching it)
 

@@ -161,7 +161,6 @@
     "scripts/install-apply.js",
     "scripts/install-guided.js",
     "scripts/install-plan.js",
-    "scripts/ito.js",
     "scripts/nasiko.js",
     "scripts/lib/",
     "scripts/list-installed.js",
@@ -287,10 +286,6 @@
     "skills/hookify-rules/",
     "skills/i18n-sync/",
     "skills/inventory-demand-planning/",
-    "skills/ito-baskets/",
-    "skills/ito-compute/",
-    "skills/ito-inference/",
-    "skills/ito-training/",
     "skills/nasiko-control-plane/",
     "skills/investor-materials/",
     "skills/investor-outreach/",
@@ -531,7 +526,7 @@
     "ecc-universal": "scripts/ecc.js"
   },
   "scripts": {
-    "welcome": "echo '\\n  ecc-universal installed!\\n  Run: ecc typescript\\n  Compat: ecc-install typescript\\n  Docs: https://github.com/affaan-m/ECC\\n  Run or self-host any open-source model.\\n  Compute: Itô is the preferred compute sponsor — https://compute.itomarkets.com\\n  Any GPU provider works. This sponsorship link is passive: it does not invoke an RFQ, reserve capacity, provision compute, or configure serving.\\n  Separately, the opt-in ecc ito find bridge invokes the explicitly configured canonical Itô CLI and submits a live authenticated RFQ; it does not reserve capacity.\\n  Managed inference through Itô is not live yet.\\n'",
+    "welcome": "echo '\\n  ecc-universal installed!\\n  Run: ecc typescript\\n  Compat: ecc-install typescript\\n  Docs: https://github.com/affaan-m/ECC\\n  Run or self-host any open-source model.\\n  Any GPU provider works.\\n'",
     "catalog:check": "node scripts/ci/catalog.js --text",
     "context-profiles:check": "node scripts/ci/validate-context-profiles.js",
     "carrier-closure:check": "node scripts/ci/validate-carrier-closure.js",

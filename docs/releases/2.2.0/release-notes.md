@@ -15,7 +15,7 @@ ECC 2.2.0 makes the universal installer a first-class, cross-harness distributio
 
 - Guided multi-harness setup and stronger doctor, repair, status, and uninstall flows.
 - Native Antigravity 2.0 documentation for Bash and PowerShell.
-- Expanded Itô, agent-evaluation, multi-model council, dev-team, living-docs, secure terminal, Pi, and TasteForge workflows, plus the experimental Nasiko CLI lifecycle bridge.
+- Expanded agent-evaluation, multi-model council, dev-team, living-docs, secure terminal, Pi, and TasteForge workflows, plus the experimental Nasiko CLI lifecycle bridge.
 - Improved Plan Canvas, memory vault, continuous learning, skill evolution, hook stability, session handling, and Discord delivery.
 
 ## Release assurance
