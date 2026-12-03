@@ -225,7 +225,7 @@ test("assigns reusable runtime ownership to ECC and the example to ito-video", (
   assert.match(skill, /skills\/taste-application\/scripts/);
   assert.match(skill, /ecc-tasteforge/);
   assert.match(skill, /example project/i);
-  assert.doesNotMatch(skill, /canonical implementation is the[\s\S]{0,100}Itô video repository/);
+  assert.doesNotMatch(skill, /canonical implementation is the[\s\S]{0,100}video repository/);
 });
 
 test("describes the deterministic workflow surface faithfully", () => {

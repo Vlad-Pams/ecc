@@ -19,8 +19,8 @@ const SKILLS = [
 ];
 const REQUIRED_SECTIONS = ['## When to Use', '## How It Works', '## Examples'];
 const FORBIDDEN_WORDS = [
-  'ito', 'itô', 'hermes', 'docusign', 'pluto', 'stellon', 'mayfield',
-  'affaan', 'alejandro', 'graphiti', 'itomarkets',
+  'ito', 'hermes', 'docusign', 'pluto', 'stellon', 'mayfield',
+  'affaan', 'alejandro', 'graphiti',
 ];
 const EM_DASH = '—';
 

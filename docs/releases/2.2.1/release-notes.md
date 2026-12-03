@@ -67,13 +67,6 @@ and signing evidence are tracked separately in the release checklist.
 - Identifier regression coverage blocks stale `ecc`, `ecc-install`, and other
   mismatched release-path commands from creeping back into user-facing docs.
 
-## Current-main documentation included in this patch
-
-- The canonical Itô workflow now documents `ecc ito accept <ticket-id>` and the
-  `ito_accept` MCP tool.
-- Acceptance is explicitly bounded to buyer-authority routing. It routes the
-  active desk quote to human review and does not claim to place a trade.
-
 ## Provenance boundary
 
 - `v2.2.1` is intended to be a signed annotated tag on exact green `main`.

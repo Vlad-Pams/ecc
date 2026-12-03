@@ -1,6 +1,6 @@
 # Curation
 
-pi/core includes 138 of 328 skills and 24 of 99 commands from the root of ECC.
+pi/core includes 138 of 324 skills and 24 of 99 commands from the root of ECC.
 Everything excluded is listed here with its reason.
 
 ## Rules
@@ -12,7 +12,7 @@ Exclude anything that:
 - wraps third-party SaaS (exa, context7, fal, videodb, x-api, social/marketing/SEO/outreach)
 - integrates commercial products (ECC Tools, ecc.tools, AgentShield, billing/ops skills)
 - depends on Claude-Code-only mechanics (hooks, agent rosters/orch-*, continuous-learning, loops, hookify, cost tracking, session save/resume, gateguard)
-- venture-specific (ito-*, prediction-market-*, hermes-*, nasiko-*, openclaw-*, x402)
+- venture-specific (prediction-market-*, hermes-*, nasiko-*, openclaw-*, x402)
 - niche domain pack (healthcare/HIPAA, supply chain/logistics, homelab, scientific, visa/legal docs) or offensive security (bug bounty)
 
 ## Excluded skills
@@ -102,10 +102,6 @@ Exclude anything that:
 | `investor-outreach` | fundraising outreach |
 | `ios-icon-gen` | Iconify API network calls at runtime |
 | `iterative-retrieval` | multi-agent subagent context mechanics; links to external social post |
-| `ito-baskets` | venture-specific ito-* |
-| `ito-compute` | venture-specific ito-* |
-| `ito-inference` | venture-specific ito-* |
-| `ito-training` | venture-specific ito-* |
 | `jira-integration` | wraps Jira SaaS API |
 | `knowledge-ops` | ops skill over MCP memory and vector stores |
 | `laravel-plugin-discovery` | wraps LaraPlugins.io SaaS MCP |

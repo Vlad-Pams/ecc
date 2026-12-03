@@ -168,8 +168,6 @@ It now has a reviewed public surface for:
 - Hermes as the optional operator shell;
 - release, security, queue, discussion, Linear, observability, and video-suite
   gates.
-- a gated Itô prediction-market skill pack for research, comparison, planning,
-  and risk review, with Itô API access kept separate and approval-based.
 
 The GitHub prerelease and npm `next` package are live now. The release remains
 approval-gated for plugin paths, video URLs, final outbound URLs, and billing

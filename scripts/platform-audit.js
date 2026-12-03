@@ -451,7 +451,7 @@ function buildLocalEvidenceChecks(rootDir) {
     ),
     buildCheck(
       'roadmap-linear-mirror',
-      includesAll(roadmap, ['linear.app/itomarkets/project/ecc-platform-roadmap', 'ITO-44', 'ITO-59']) ? 'pass' : 'fail',
+      includesAll(roadmap, ['ecc-platform-roadmap', 'ITO-44', 'ITO-59']) ? 'pass' : 'fail',
       'repo roadmap mirrors the Linear roadmap and security/operator lanes',
       { path: 'docs/ECC-2.0-GA-ROADMAP.md' }
     ),

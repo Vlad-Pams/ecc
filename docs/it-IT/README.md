@@ -115,7 +115,6 @@ Usa la [configurazione guidata](#installa-ecc) oppure i [comandi nativi del plug
   <a href="https://www.coderabbit.ai" title="CodeRabbit"><img src="../../assets/images/sponsors/coderabbit.png" height="54" alt="CodeRabbit" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.greptile.com/go/ecc" title="Greptile"><img src="../../assets/images/sponsors/greptile.png" height="54" alt="Greptile" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://platform.kimi.ai?aff=ecc" title="Moonshot AI - Kimi"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/moonshot-dark.png" /><img src="../../assets/images/sponsors/moonshot.png" width="132" alt="Moonshot AI - Kimi" /></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://compute.itomarkets.com" title="Itô Markets"><picture><source media="(prefers-color-scheme: light)" srcset="../../assets/images/sponsors/ito-transparent-light.png" /><img src="../../assets/images/sponsors/ito-transparent.png" width="96" alt="Itô Markets" /></picture></a>&nbsp;&nbsp;&nbsp;
   <a href="https://serpapi.com/github-ecc" title="SerpApi: Web Search API"><picture><source media="(prefers-color-scheme: dark)" srcset="../../assets/images/sponsors/serpapi-logo-dark-mode.svg" /><img src="../../assets/images/sponsors/serpapi-logo-light-mode.svg" width="200" alt="SerpApi: Web Search API" /></picture></a>
 </p>
 
@@ -793,20 +792,17 @@ claude
 
 Se il tuo gateway rimappa i nomi dei modelli, configuralo in Claude Code e non in ECC. Gli hook, le skill, i comandi e le regole di ECC sono indipendenti dal provider del modello una volta che la CLI `claude` funziona già. Consulta la [documentazione sul gateway LLM](https://docs.anthropic.com/en/docs/claude-code/llm-gateway) e la [documentazione sulla configurazione dei modelli](https://docs.anthropic.com/en/docs/claude-code/model-config) di Anthropic.
 
-Esegui o ospita in self-hosting qualsiasi modello open source dietro quel gateway, usando una configurazione separata di calcolo e di serving. Se ti serve capacità GPU, [Itô](https://compute.itomarkets.com) è lo sponsor di calcolo preferito da ECC; va bene qualsiasi provider di GPU. Il link di sponsorizzazione è passivo: non avvia alcuna RFQ, non riserva capacità, non effettua il provisioning di risorse di calcolo e non configura il serving. A parte questo, `ecc ito find` invoca la CLI canonica di Itô configurata esplicitamente e invia una RFQ autenticata reale; non riserva capacità. L'inferenza gestita tramite Itô non è ancora attiva.
+Esegui o ospita in self-hosting qualsiasi modello open source dietro quel gateway, usando una configurazione separata di calcolo e di serving. Va bene qualsiasi provider di GPU.
 
-### Self-hosting di Kimi con ECC + calcolo Itô
+### Self-hosting di Kimi con ECC
 
 L'harness Kimi Code e il livello di model serving sono separati. ECC configura l'agent harness; tu porti un endpoint API ([ottieni una chiave API di Kimi](https://platform.kimi.ai?aff=ecc)) oppure ospiti in self-hosting un modello Kimi open-weight sulla tua capacità GPU. Questo adapter è verificato con Kimi Code 0.31.x (`@moonshot-ai/kimi-code`):
 
 <table aria-label="Percorso del modello Kimi locale" width="100%">
 <tr>
 <td width="33%" align="center">
-  <a href="https://compute.itomarkets.com">
-    <picture><source media="(prefers-color-scheme: light)" srcset="../../assets/images/sponsors/ito-transparent-light.png" /><img src="../../assets/images/sponsors/ito-transparent.png" width="92" alt="Itô Markets" /></picture><br />
-    <strong>1. Ottieni capacità GPU</strong>
-  </a><br />
-  <sub>Usa Itô o qualsiasi provider di GPU.</sub>
+  <strong>1. Ottieni capacità GPU</strong><br />
+  <sub>Usa qualsiasi provider di GPU.</sub>
 </td>
 <td width="33%" align="center">
   <a href="https://www.moonshot.ai">
@@ -835,21 +831,13 @@ kimi
 
 Kimi Code individua in modo nativo le istruzioni installate in `.kimi-code/AGENTS.md` e i workflow in `.kimi-code/skills/`; anche `.agents/skills/` a livello di progetto è una posizione di individuazione ufficiale. ECC unisce (merge) in sicurezza le voci MCP del progetto in `.kimi-code/mcp.json` e non modifica il file a livello utente `~/.kimi-code/config.toml`. Kimi Code supporta hook nativi, ma l'attuale adapter di progetto gestito di ECC non li configura, perciò questo installer non offre profili di hook per Kimi. Il dry-run dell'installer e la suite di regressione verificano che ogni scrittura gestita per Kimi resti all'interno della root locale al progetto `.kimi-code/`.
 
-### Bridge con la CLI di calcolo Itô
-
-`ecc ito` delega al client canonico di Itô installato separatamente; ECC non mantiene un secondo client API. `ecc ito login [--no-browser]` esegue l'autorizzazione del dispositivo, apre per impostazione predefinita la pagina di verifica di Itô e rende persistente un token del dispositivo nel Portachiavi di macOS (Keychain); `--no-browser` sopprime il passaggio alla pagina. ECC stesso non effettua alcuna automazione del browser. `ecc ito auth` serve solo per la validazione e rifiuta `--no-browser`. Le operazioni disponibili sono `ecc ito login`, `ecc ito auth`, `ecc ito find`, `ecc ito status` e `ecc ito evals`, quest'ultima è soggetta a un controllo di accesso separato. I tool MCP corrispondenti restano `ito_auth`, `ito_find` e `ito_status`; `ito_auth` convalida le credenziali esistenti e la qualificazione dei nodi è disponibile solo da CLI.
-
-Il pacchetto `ito-compute-cli` al momento non è pubblicato. Compilalo in locale dal repo del runtime di Itô (privato mentre il desk viene consolidato; i design partner ottengono l'accesso) in `cli/ito-compute-cli`, esegui `npm ci` e `npm run check`, poi imposta `ECC_ITO_CLI_EXECUTABLE` sul percorso assoluto di `dist/bin/ito.js` di quella build. Il login non eredita mai `ITO_API_KEY`; auth, find e status inoltrano `ITO_API_KEY` direttamente quando è configurata, e `ITO_AUTH_MODE=legacy` non è richiesto. `ecc ito logout` revoca la credenziale corrente del dispositivo e ne conserva la copia locale se la revoca remota non può essere confermata. I token del dispositivo usano per impostazione predefinita il Keychain di macOS; il fallback esplicito su file deve mantenere permessi di directory/file riservati al solo proprietario. ECC non individua questo client, che custodisce credenziali, tramite `PATH`. Consulta la [skill `ito-compute`](../../skills/ito-compute/SKILL.md) per il contratto completo su autorità RFQ e configurazione MCP.
-
-`find` invia una RFQ autenticata reale. Non riserva capacità. `evals` richiede sia `ITO_ENABLE_SIXTYTWO_LIVE=1` sia `--live-sixtytwo`, un `sixtytwo-cli==0.3.33` installato separatamente, un elenco esplicito di nodi e una directory di configurazione assoluta già esistente. Non può noleggiare, avviare, recuperare, riparare né acquistare. ECC non espone alcun percorso per bloccare preventivi, acquistare, eseguire workload o fare inferenza, e non sostituisce mai un client mancante o una chiamata reale fallita con un risultato locale.
-
 ## Novità
 
 Release attuale: **2.2.3** (2026-10-01). Punti salienti della linea 2.2:
 
 - Configurazione guidata e basata su manifest per Claude Code, Codex e Kimi Code, con proprietà dell'install-state, doctor, repair e disinstallazione.
 - Installazione nativa per Antigravity, un sottile adapter per Pi e il release gate sull'artefatto impacchettato, testato su Linux, macOS e Windows.
-- Review nel browser con Plan Canvas, il memory vault unificato (`ecc memory`) e la famiglia di skill di calcolo Itô.
+- Review nel browser con Plan Canvas e il memory vault unificato (`ecc memory`).
 
 Cronologia completa: [CHANGELOG.md](../../CHANGELOG.md). Le note di ogni release e le relative evidenze si trovano in [docs/releases/](../../docs/releases/).
 

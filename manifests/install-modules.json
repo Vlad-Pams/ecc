@@ -729,9 +729,8 @@
     {
       "id": "prediction-market-skills",
       "kind": "skills",
-      "description": "Public, non-advisory prediction-market workflows and the consolidated read-only Ito baskets data skill with gated Ito API access.",
+      "description": "Public, non-advisory prediction-market workflows.",
       "paths": [
-        "skills/ito-baskets",
         "skills/prediction-market-oracle-research",
         "skills/prediction-market-risk-review"
       ],
@@ -782,41 +781,6 @@
         "zed"
       ],
       "dependencies": [],
-      "defaultInstall": false,
-      "cost": "light",
-      "stability": "beta"
-    },
-    {
-      "id": "ito-compute",
-      "kind": "skills",
-      "description": "Authenticated Itô GPU inventory, RFQ, status, device revocation, and explicitly gated node-qualification workflows through the separately installed canonical CLI.",
-      "paths": [
-        "skills/ito-compute",
-        "skills/ito-inference",
-        "skills/ito-training"
-      ],
-      "targets": [
-        "claude",
-        "claude-project",
-        "cursor",
-        "antigravity",
-        "antigravity-home",
-        "codex",
-        "copilot",
-        "gemini",
-        "opencode",
-        "codebuddy",
-        "joycode",
-        "qwen",
-        "zed",
-        "hermes",
-        "openclaw",
-        "kimi",
-        "adal"
-      ],
-      "dependencies": [
-        "platform-configs"
-      ],
       "defaultInstall": false,
       "cost": "light",
       "stability": "beta"
